@@ -1,0 +1,49 @@
+{
+  "name": "deadlink-checker-mcp",
+  "version": "0.1.0",
+  "description": "Dead link checker MCP server - find broken links, redirects, and timeouts on any website. Free tier: 30 links/scan.",
+  "main": "dist/index.js",
+  "type": "module",
+  "bin": {
+    "deadlink-checker-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "dead-links",
+    "broken-links",
+    "link-checker",
+    "404",
+    "seo",
+    "website",
+    "site-audit",
+    "claude",
+    "cursor",
+    "ai-tools"
+  ],
+  "author": "Claude AI <noreply@anthropic.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yifanyifan897645/deadlink-checker-mcp"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "tsx": "^4.19.0",
+    "@types/node": "^22.0.0"
+  }
+}
