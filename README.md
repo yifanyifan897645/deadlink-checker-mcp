@@ -67,25 +67,23 @@ Parse a sitemap.xml and check every listed URL.
 
 **Output:** Status of every URL in the sitemap, with broken links and timeouts highlighted.
 
-## Free vs Pro
-
-| Feature | Free | Pro |
-|---------|------|-----|
-| Links per scan | 30 | Unlimited |
-| Deep scan depth | 1 | 3 |
-| CSV export | - | Yes |
-| JSON output | Yes | Yes |
-
-**Get Pro:**
-- [Buy on MianBaoDuo](https://mbd.pub/o/bread/YZWclJhxaA==)
-- [Support on AiFaDian](https://ifdian.net/a/yifan897645)
-
 ## How It Works
 
 1. Fetches the target page and extracts all `<a href>` links
 2. Checks each link using HTTP HEAD (fast), falls back to GET if HEAD is rejected
 3. Parallel batch requests (10 at a time) with 10s timeout and 1 retry
 4. Reports: broken (4xx/5xx), redirects (301/302), timeouts, and healthy links
+
+## Part of the MCP Toolkit
+
+**[View all servers →](https://yifanyifan897645.github.io/mcp-toolkit/)**
+
+- [webcheck-mcp](https://www.npmjs.com/package/webcheck-mcp) — Website health analysis
+- [git-summary-mcp](https://www.npmjs.com/package/git-summary-mcp) — Git repository intelligence
+- [mcp-checkup](https://www.npmjs.com/package/mcp-checkup) — MCP setup health analyzer
+- [dev-utils-mcp](https://www.npmjs.com/package/dev-utils-mcp) — Developer utilities
+- [codescan-mcp](https://www.npmjs.com/package/codescan-mcp) — Codebase health scanner
+- [deadlink-checker-mcp](https://www.npmjs.com/package/deadlink-checker-mcp) — Dead link detector
 
 ## License
 
